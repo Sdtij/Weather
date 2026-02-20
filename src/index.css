@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global styles for the Weather Application */
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-100 text-slate-900 dark:bg-slate-900 dark:text-slate-100;
+}
+
+.card {
+  @apply rounded-2xl bg-white/80 p-5 shadow-sm ring-1 ring-slate-200 backdrop-blur dark:bg-slate-800/70 dark:ring-slate-700;
+}
+
+.card-title {
+  @apply text-sm font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400;
+}
+
+.card-value {
+  @apply text-xl font-semibold text-slate-900 dark:text-slate-50;
+}
+
+.fade-in {
+  animation: fade-in 0.35s ease-out;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
